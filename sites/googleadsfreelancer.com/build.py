@@ -359,8 +359,10 @@ EMAIL_JS = ("<script>(function(){var l=document.querySelectorAll('a.em');for(var
             "m=a.getAttribute('data-u')+'@'+a.getAttribute('data-d');a.href='mailto:'+m;"
             "a.textContent=(a.getAttribute('data-pre')||'')+m;}})();</script>")
 # Lead form: posts to FORM_ENDPOINT via fetch. On success pushes generate_lead (budget_band, form_type, product, cta_location) and goes to
-# /thanks/?src=form once GTM has handled the event (or after 1.5 s if GTM is blocked). No mailto fallback. A failed send shows the
-# message next to the button and pushes form_error (form_type, error_message), so failures show up in GA4.
+# /thanks/?src=form once GTM has handled the event (or after 1.5 s if GTM is blocked). A failed send shows, next to the button, a link
+# that opens the visitor's email with the answers already filled in, plus the plain address, and pushes form_error (form_type,
+# error_message) so failures show up in GA4. In Dec 2026 the endpoint's host began answering cross-site posts with a cookie
+# challenge (HTTP 409), so every send failed. The prefilled email link keeps the enquiry from being lost until that is fixed.
 FORM_JS = ("<script>(function(){var f=document.getElementById('form');if(!f)return;"
            "var st=f.querySelector('.form-status:not(.platforms-status)'),btn=f.querySelector('button'),w=f.querySelector('input[name=website]');"
            "function band(){var r=f.querySelector('input[name=budget]:checked');return r?r.value:''}"
@@ -368,7 +370,9 @@ FORM_JS = ("<script>(function(){var f=document.getElementById('form');if(!f)retu
            "if(w)w.addEventListener('input',function(){var v=w.value.replace(/^\\s*https?:\\/\\//i,'');if(v!==w.value)w.value=v;});"
            "function fail(x){btn.disabled=false;try{console.warn('form not sent',x);(window.dataLayer=window.dataLayer||[]).push({event:'form_error',form_type:f.getAttribute('data-form')||'lead',error_message:String((x&&x.message)||x||'').slice(0,100)})}catch(e){}"
            "var m='" + MAIL_USER + "'+'@'+'" + MAIL_DOMAIN + "';"
-           "st.innerHTML='Could not send just now. Please try again in a moment, or write to <a href=\"mailto:'+m+'\">'+m+'</a>.';}"
+           "var b=[];try{new FormData(f).forEach(function(v,k){if(typeof v==='string'&&v&&!/^(botcheck|subject|from_name)$/.test(k))b.push(k+': '+v)})}catch(e){}"
+           "var h='mailto:'+m+'?subject='+encodeURIComponent('Website form, '+location.hostname)+'&amp;body='+encodeURIComponent(b.join('\\n'));"
+           "st.innerHTML='The form could not be sent just now. <a href=\"'+h+'\"><strong>Send it by email instead</strong></a>, with your answers already filled in. Or write to <a href=\"mailto:'+m+'\">'+m+'</a>.';}"
            "f.addEventListener('submit',function(e){e.preventDefault();"
            "var pf=f.querySelector('input[name=platforms]'),ps=[].slice.call(f.querySelectorAll('input[name=platforms]:checked')).map(function(x){return x.value});"
            "var pst=f.querySelector('.platforms-status');if(pst)pst.textContent=ps.length?'':'Pick at least one platform.';"
