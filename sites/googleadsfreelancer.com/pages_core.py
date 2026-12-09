@@ -276,7 +276,7 @@ PAGES = [
 "meta": 'Independent Google Ads consultant for companies and in-house teams: strategy, second opinions, coaching and hands-on fixes. 14+ years, no agency layer.',
 "kicker": "Google Ads consulting",
 "h1": "An independent Google Ads consultant, for when you need a senior opinion more than another vendor",
-"lead": "Consulting for companies that run Google Ads in-house or through an agency and want someone with no stake in the retainer to look at the account, set the strategy, or fix the parts nobody owns.",
+"lead": "I am Diego Willian Zietek, an independent Google Ads consultant for companies in the United States, Canada and Europe, with 14+ years of hands-on work. Consulting for companies that run Google Ads in-house or through an agency and want someone with no stake in the retainer to look at the account, set the strategy, or fix the parts nobody owns.",
 "service_name": "Google Ads consulting",
 "body": """
 <section><div class="wrap">

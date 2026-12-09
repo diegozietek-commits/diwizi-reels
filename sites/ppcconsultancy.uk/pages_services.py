@@ -89,7 +89,7 @@ PAGES = [
 "meta": 'PPC management for UK and Irish firms: Google, Microsoft and Meta Ads run weekly by one consultant, landing pages and tracking included.',
 "kicker": "PPC management",
 "h1": "PPC management by the consultant you spoke to, with the landing pages and tracking included",
-"lead": "Ongoing management of Google Ads, Microsoft Advertising and Meta Ads for UK and Irish companies that sell through enquiries, demos, booked calls or a basket. One person does the weekly work, builds the pages the ads land on and keeps the measurement honest. Flat monthly fee, never a percentage of spend.",
+"lead": "I am Diego Willian Zietek, an independent PPC consultant with 14+ years of hands-on work. Ongoing management of Google Ads, Microsoft Advertising and Meta Ads for UK and Irish companies that sell through enquiries, demos, booked calls or a basket. One person does the weekly work, builds the pages the ads land on and keeps the measurement honest. Flat monthly fee, never a percentage of spend.",
 "service_name": "PPC management",
 "body": """
 <section><div class="wrap">

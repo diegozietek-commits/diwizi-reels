@@ -8,7 +8,7 @@ PAGES = [
 "meta": 'Google Ads management by an independent specialist with 14+ years: weekly work in the account, a written monthly report, flat fee, no long contract.',
 "kicker": "Google Ads management",
 "h1": "Google Ads management where the senior person is the only person",
-"lead": "Ongoing management of Search, Shopping, Performance Max and YouTube campaigns, done by me every week, priced as a flat monthly fee and reported in the numbers an owner cares about.",
+"lead": "I am Diego Willian Zietek, an independent Google Ads specialist for companies in the United States, Canada and Europe. Ongoing management of Search, Shopping, Performance Max and YouTube campaigns, done by me every week, priced as a flat monthly fee and reported in the numbers an owner cares about.",
 "service_name": "Google Ads management",
 "body": """
 <section><div class="wrap">

@@ -103,7 +103,7 @@ PAGES = [
 "meta": "Independent Google Ads (formerly AdWords) consultant for UK businesses: reviews, strategy and hands-on fixes from one senior specialist, not an agency team. In pounds.",
 "kicker": "Google Ads consultant",
 "h1": "A Google Ads consultant who has run accounts for 14+ years, hired directly instead of through an agency",
-"lead": "Consulting for UK businesses that want a senior person to look at the Google Ads account, say what is wrong in writing and fix it, or to stay on as the person running it. One consultant, no handover to a junior.",
+"lead": "I am Diego Willian Zietek, an independent Google Ads consultant for UK and Irish businesses, with 14+ years of hands-on work. Consulting for UK businesses that want a senior person to look at the Google Ads account, say what is wrong in writing and fix it, or to stay on as the person running it. One consultant, no handover to a junior.",
 "service_name": "Google Ads consulting",
 "body": """
 <section><div class="wrap">
