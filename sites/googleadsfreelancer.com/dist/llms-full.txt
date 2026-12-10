@@ -2,7 +2,7 @@
 
 > Diego Willian Zietek, independent Google Ads and paid media consultant with 14+ years of hands-on work. Runs Google Ads, with Meta and Microsoft Advertising when they fit, personally, for a flat monthly fee. Accounts stay in the client's name. Based in Curitiba, Brazil; works remotely in English.
 
-Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-09.
+Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-10.
 
 
 ---
@@ -2163,7 +2163,7 @@ This site is a set of static pages. It uses the following third-party tags, load
 - Google Ads conversion measurement. When you arrive from a Google ad and send the form, the enquiry is reported back to Google Ads as a conversion so ad spend can be judged on real outcomes.
 You can block these with your browser's tracking protection or an extension such as Google's Analytics opt-out; the site works the same without them.
 
-- Contact form. What you type in the form, with the page it was sent from and your IP address (kept to stop abuse), goes straight to my inbox through a small script on diwizi.com, my business site, hosted by HostGator. The message is not stored on either site. I use it only to reply.
+- Contact form. What you type in the form, with the page it was sent from, is received by a small script that runs with this site on Cloudflare. It sends the message to my inbox through Cloudflare Email Routing and keeps a copy in my Cloudflare account for up to 90 days, so that a message is not lost if an email fails. The script does not store your IP address. If it is unavailable, the form falls back to a script on diwizi.com, my business site, hosted by HostGator. I use the message only to reply.
 
 - Email. Messages to hello [at] diwizi.com go to Diego Willian Zietek directly and are kept for the purpose of replying and, if you become a client, running the engagement.
 

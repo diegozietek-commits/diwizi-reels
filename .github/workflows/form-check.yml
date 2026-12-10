@@ -1,0 +1,19 @@
+name: Form check
+
+# Daily check that the contact forms of both sites can receive an enquiry (sites/form_check.py).
+# Nothing is submitted. A failed run makes GitHub email the repository owner.
+on:
+  schedule:
+    - cron: "23 9 * * *" # 09:23 UTC, 06:23 in Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check both contact forms
+        run: python3 sites/form_check.py

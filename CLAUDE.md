@@ -30,6 +30,19 @@ of it on `domain_analytics/whois/overview` with large filtered queries. Rules:
 - The sites also skip GTM when `navigator.webdriver` is true or the UA contains `HeadlessChrome`; do not
   remove that guard. `/?internal=1` marks a browser as internal traffic (`/?internal=0` clears it).
 
+## Contact forms (10 Dec 2026)
+
+- Each site's form posts to `/api/lead` on its own domain. `worker.js` (same file in both sites) saves the enquiry in
+  Workers KV (`LEADS`, kept 90 days) and emails it through Cloudflare Email Routing (`LEAD_EMAIL`, sender `LEAD_FROM`).
+  The inbox is the secret `LEAD_TO`, set by Diego in the Cloudflare dashboard on each Worker. Never write it in the repo.
+- An enquiry whose email fails stays saved and is retried every hour (cron) and whenever the health is read
+  (`GET /api/lead`, counts only). The page falls back to the old script on diwizi.com only if the receiver kept
+  nothing, and then to a prefilled email link.
+- Do not send the old script's anti-bot cookie from the Worker or from a test: bypassing the host's challenge was
+  refused on 9 Dec 2026. That challenge (HTTP 409 on cross-site posts) is why every enquiry was lost in early Dec.
+- `.github/workflows/form-check.yml` runs `sites/form_check.py` every day and fails if a form cannot receive.
+- If the form flow changes, update the "Contact form" item on both `/privacy/` pages.
+
 ## Sites (`sites/`)
 
 - `googleadsfreelancer.com` (US/Canada, GTM-TB2NHZCH) and `ppcconsultancy.uk` (UK, GTM-TZDFPPMX) are static

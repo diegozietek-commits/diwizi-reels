@@ -358,11 +358,12 @@ CLICK_JS = ("<script>document.addEventListener('click',function(e){var a=e.targe
 EMAIL_JS = ("<script>(function(){var l=document.querySelectorAll('a.em');for(var i=0;i<l.length;i++){var a=l[i],"
             "m=a.getAttribute('data-u')+'@'+a.getAttribute('data-d');a.href='mailto:'+m;"
             "a.textContent=(a.getAttribute('data-pre')||'')+m;}})();</script>")
-# Lead form: posts to FORM_ENDPOINT via fetch. On success pushes generate_lead (budget_band, form_type, product, cta_location) and goes to
-# /thanks/?src=form once GTM has handled the event (or after 1.5 s if GTM is blocked). A failed send shows, next to the button, a link
-# that opens the visitor's email with the answers already filled in, plus the plain address, and pushes form_error (form_type,
-# error_message) so failures show up in GA4. In Dec 2026 the endpoint's host began answering cross-site posts with a cookie
-# challenge (HTTP 409), so every send failed. The prefilled email link keeps the enquiry from being lost until that is fixed.
+# Lead form: posts via fetch to /api/lead, the receiver in worker.js on this site's own domain, which saves the enquiry and emails
+# it. Only if that receiver kept nothing (a "relay_" answer or no answer) does the page post to FORM_ENDPOINT, the earlier script on
+# diwizi.com, whose host began answering cross-site posts with a cookie challenge in Dec 2026. On success the page pushes
+# generate_lead (budget_band, form_type, product, cta_location) and goes to /thanks/?src=form once GTM has handled the event (or
+# after 1.5 s if GTM is blocked). If everything fails it shows, next to the button, a link that opens the visitor's email with
+# the answers already filled in, plus the plain address, and pushes form_error (form_type, error_message).
 FORM_JS = ("<script>(function(){var f=document.getElementById('form');if(!f)return;"
            "var st=f.querySelector('.form-status:not(.platforms-status)'),btn=f.querySelector('button'),w=f.querySelector('input[name=website]');"
            "function band(){var r=f.querySelector('input[name=budget]:checked');return r?r.value:''}"
@@ -381,7 +382,9 @@ FORM_JS = ("<script>(function(){var f=document.getElementById('form');if(!f)retu
            "var fd=new FormData(f);if(pf){fd.delete('platforms');fd.set('platforms',ps.join(', '))}var v=(w&&w.value||'').trim().replace(/^https?:\\/\\//i,'');fd.set('website',v);"
            "var bare=[];fd.forEach(function(x,k){if(typeof x==='string'&&/^\\s*https?:\\/\\/\\S*\\s*$/i.test(x))bare.push([k,x.trim().replace(/^https?:\\/\\//i,'')])});bare.forEach(function(x){fd.set(x[0],x[1])});"
            "btn.disabled=true;st.textContent='Sending\\u2026';"
-           "fetch(f.action,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){return r.json()}).then(function(j){"
+           "function send(u){return fetch(u,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){return r.json()})}"
+           "send('/api/lead').catch(function(x){return{success:false,message:'relay_'+String((x&&x.message)||x)}})"
+           ".then(function(j){return(j&&!j.success&&/^relay_/.test(j.message||''))?send(f.action):j}).then(function(j){"
            "if(!(j&&j.success))throw new Error((j&&j.message)||'error');"
            "var done=false;function go(){if(done)return;done=true;location.href='/thanks/?src=form'}"
            "window.dataLayer=window.dataLayer||[];"
@@ -935,7 +938,7 @@ def privacy_page():
 <ul><li><b>Google Analytics 4.</b> Measures visits, pages viewed, clicks on the quote and email links and form submissions, to understand which pages are useful. Sets first-party cookies (<code>_ga</code>, <code>_ga_*</code>), subject to the consent choice where one is asked. Data is processed by Google under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.</li>
 <li><b>Google Ads conversion measurement.</b> When you arrive from a Google ad and send the form, the enquiry is reported back to Google Ads as a conversion so ad spend can be judged on real outcomes.</li></ul>
 <p>You can block these with your browser's tracking protection or an extension such as Google's <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Analytics opt-out</a>; the site works the same without them.</p>
-<ul><li><b>Contact form.</b> What you type in the form, with the page it was sent from and your IP address (kept to stop abuse), goes straight to my inbox through a small script on diwizi.com, my business site, hosted by HostGator. The message is not stored on either site. I use it only to reply.</li>
+<ul><li><b>Contact form.</b> What you type in the form, with the page it was sent from, is received by a small script that runs with this site on Cloudflare. It sends the message to my inbox through Cloudflare Email Routing and keeps a copy in my Cloudflare account for up to 90 days, so that a message is not lost if an email fails. The script does not store your IP address. If it is unavailable, the form falls back to a script on diwizi.com, my business site, hosted by HostGator. I use the message only to reply.</li>
 <li><b>Email.</b> Messages to {email_link()} go to {NAME} directly and are kept for the purpose of replying and, if you become a client, running the engagement.</li>
 <li><b>Hosting.</b> Pages are served by Cloudflare, which processes IP addresses and request logs to deliver the site and protect it from abuse.</li></ul>
 <h2>Your rights</h2>
