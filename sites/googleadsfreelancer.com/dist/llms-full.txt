@@ -2,7 +2,7 @@
 
 > Diego Willian Zietek, independent Google Ads and paid media consultant with 14+ years of hands-on work. Runs Google Ads, with Meta and Microsoft Advertising when they fit, personally, for a flat monthly fee. Accounts stay in the client's name. Based in Curitiba, Brazil; works remotely in English.
 
-Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-10.
+Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-21.
 
 
 ---
@@ -22,7 +22,7 @@ Trutek, truck parts, Google Ads since 2020. About 260 attributed contact convers
 
 Health plan reseller, October 2019. 651 quote requests from Google Ads at R$ 14.31 each, on the same spend as the month before.
 
-Also on the results page: a Houston HVAC and plumbing engagement whose data is confidential by contract, and a 5,000-student enrolment target hit three months early. Read the cases and their limits →
+Also on the results page: a Houston HVAC and plumbing engagement whose data is confidential by contract (see PPC consultant in Houston), and a 5,000-student enrolment target hit three months early. Read the cases and their limits →
 
 ### What you get every month
 
@@ -92,7 +92,7 @@ The same intent at a lower cost per click for B2B, finance and professional serv
 
 Facebook and Instagram for demand creation, remarketing and lead generation, measured against the CRM rather than the platform's own numbers.
 
-Two or more platforms under one operator and one measurement layer is PPC management. Agencies that need a senior operator on a client account: white label PPC.
+Two or more platforms under one operator and one measurement layer is PPC management. Agencies that need a senior operator on a client account: white label PPC. What a senior specialist does differently, and how to check it before hiring: Google Ads expert.
 
 ## Who this fits
 
@@ -240,7 +240,7 @@ I am Diego Willian Zietek, an independent Google Ads consultant for companies in
 
 Management is the weekly work inside the account. Consulting is the layer above it: deciding what the account is for, how it should be structured, what to measure, and whether the people running it are doing the right things. Most companies buy management and get no consulting, because the person running the account has neither the seniority nor the incentive to question the setup they inherited.
 
-I offer Google Ads consulting in three shapes. All of them are delivered by me, in writing and on calls, and none of them require you to move the account.
+I offer Google Ads consulting in three shapes. All of them are delivered by me, in writing and on calls, and none of them require you to move the account. If you are still comparing people to hire, what a Google Ads expert does differently sets out how to check it.
 
 ### Strategy and structure
 
@@ -394,7 +394,7 @@ A fixed fee regardless of spend. Incentives are cleaner and budgeting is predict
 
 ### Hourly
 
-Rates vary enormously with seniority and market. Fine for audits and advisory. Bad for ongoing management, because you start hesitating before asking a question, which is exactly when accounts drift.
+Rates vary enormously with seniority and market (how to check seniority before hiring is on Google Ads expert). Fine for audits and advisory. Bad for ongoing management, because you start hesitating before asking a question, which is exactly when accounts drift.
 
 The number nobody quotes: whatever the model, ask what happens to the account if you leave. If the campaigns, conversion actions and tags live in the vendor's accounts rather than yours, the real price is that you cannot go.
 
@@ -1677,7 +1677,7 @@ The same trade costs very different amounts in neighboring markets: HVAC repair 
 
 ## How I run a contractor account
 
-The order of work I follow in a home services account. The Houston engagement on results is described there without figures, because its data is confidential by contract.
+The order of work I follow in a home services account. The Houston engagement on results is described there without figures, because its data is confidential by contract. For Houston businesses: PPC consultant in Houston.
 
 - Campaigns split by type of job, so urgent, cheaper work does not absorb the budget meant for installs and higher-value repairs.
 

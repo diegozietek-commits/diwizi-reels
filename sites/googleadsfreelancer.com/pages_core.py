@@ -129,7 +129,7 @@ PAGES = [
 <section><div class="wrap">
 <h2>Client results, with the platform and the period attached</h2>
 <div class="cols">
-<div class="card"><h3>Published cases, with their limits</h3><p><strong>Trutek, truck parts, Google Ads since 2020.</strong> About 260 attributed contact conversions from 5,707 clicks in the account's history, at R$ 63.61 per conversion.</p><p><strong>Health plan reseller, October 2019.</strong> 651 quote requests from Google Ads at R$ 14.31 each, on the same spend as the month before.</p><p>Also on the results page: a Houston HVAC and plumbing engagement whose data is confidential by contract, and a 5,000-student enrolment target hit three months early. <a href="/results/">Read the cases and their limits →</a></p></div>
+<div class="card"><h3>Published cases, with their limits</h3><p><strong>Trutek, truck parts, Google Ads since 2020.</strong> About 260 attributed contact conversions from 5,707 clicks in the account's history, at R$ 63.61 per conversion.</p><p><strong>Health plan reseller, October 2019.</strong> 651 quote requests from Google Ads at R$ 14.31 each, on the same spend as the month before.</p><p>Also on the results page: a Houston HVAC and plumbing engagement whose data is confidential by contract (see <a href="/ppc-consultant-houston/">PPC consultant in Houston</a>), and a 5,000-student enrolment target hit three months early. <a href="/results/">Read the cases and their limits →</a></p></div>
 <div class="card"><h3>What you get every month</h3><ul><li>Weekly work inside the account: search terms, bids, budgets, ads, exclusions</li><li>Conversion tracking maintained: GA4, Tag Manager, offline import</li><li>Landing pages written and built by me on your site or page builder; work that needs your developer is specified for them</li><li>A written report on cost per customer and what changed</li><li>Direct access to me, no account manager in between</li></ul></div>
 </div>
 </div></section>
@@ -154,7 +154,7 @@ PAGES = [
 <div class="card"><h3><a href="/microsoft-ads-management/">Microsoft Advertising</a></h3><p>The same intent at a lower cost per click for B2B, finance and professional services. Managed natively, not just imported.</p></div>
 <div class="card"><h3><a href="/meta-ads-management/">Meta Ads</a></h3><p>Facebook and Instagram for demand creation, remarketing and lead generation, measured against the CRM rather than the platform's own numbers.</p></div>
 </div>
-<p>Two or more platforms under one operator and one measurement layer is <a href="/ppc-management/">PPC management</a>. Agencies that need a senior operator on a client account: <a href="/white-label-ppc/">white label PPC</a>.</p>
+<p>Two or more platforms under one operator and one measurement layer is <a href="/ppc-management/">PPC management</a>. Agencies that need a senior operator on a client account: <a href="/white-label-ppc/">white label PPC</a>. What a senior specialist does differently, and how to check it before hiring: <a href="/google-ads-expert/">Google Ads expert</a>.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -282,7 +282,7 @@ PAGES = [
 <section><div class="wrap">
 <h2>What a Google Ads consultant does that a manager does not</h2>
 <p>Management is the weekly work inside the account. Consulting is the layer above it: deciding what the account is for, how it should be structured, what to measure, and whether the people running it are doing the right things. Most companies buy management and get no consulting, because the person running the account has neither the seniority nor the incentive to question the setup they inherited.</p>
-<p>I offer Google Ads consulting in three shapes. All of them are delivered by me, in writing and on calls, and none of them require you to move the account.</p>
+<p>I offer Google Ads consulting in three shapes. All of them are delivered by me, in writing and on calls, and none of them require you to move the account. If you are still comparing people to hire, <a href="/google-ads-expert/">what a Google Ads expert does differently</a> sets out how to check it.</p>
 <div class="cols">
 <div class="card"><h3>Strategy and structure</h3><p>How budget should split across Search, Shopping, Performance Max and YouTube; how campaigns should map to margin, service line and geography; what a realistic cost per customer is given your auction. Delivered as a written plan your team or agency can execute.</p></div>
 <div class="card"><h3>Second opinion on an agency or freelancer</h3><p>You suspect the account is under-managed but cannot prove it. I review the account, the reporting and the invoices, and tell you plainly what is being done well, what is not, and what to ask for. The <a href="/google-ads-audit/">audit</a> is the formal version of this.</p></div>
@@ -399,7 +399,7 @@ PAGES = [
 <div class="cols">
 <div class="card"><h3>Percentage of ad spend</h3><p>Typically 10% to 20% of monthly spend, often with a minimum. Easy to understand, and the incentive runs backwards: the consultant earns more when you spend more, not when you spend better. Watch what happens when the honest advice is to cut budget.</p></div>
 <div class="card"><h3>Flat monthly retainer</h3><p>A fixed fee regardless of spend. Incentives are cleaner and budgeting is predictable. The risk is scope: if landing pages, tracking or reporting sit outside the retainer, the recommendations you need most never get implemented.</p></div>
-<div class="card"><h3>Hourly</h3><p>Rates vary enormously with seniority and market. Fine for audits and advisory. Bad for ongoing management, because you start hesitating before asking a question, which is exactly when accounts drift.</p></div>
+<div class="card"><h3>Hourly</h3><p>Rates vary enormously with seniority and market (how to check seniority before hiring is on <a href="/google-ads-expert/">Google Ads expert</a>). Fine for audits and advisory. Bad for ongoing management, because you start hesitating before asking a question, which is exactly when accounts drift.</p></div>
 </div>
 <p class="note">The number nobody quotes: whatever the model, ask what happens to the account if you leave. If the campaigns, conversion actions and tags live in the vendor's accounts rather than yours, the real price is that you cannot go.</p>
 </div></section>

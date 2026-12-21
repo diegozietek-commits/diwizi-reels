@@ -325,7 +325,7 @@ PAGES = [
 
 <section><div class="wrap">
 <h2>How I run a contractor account</h2>
-<p>The order of work I follow in a home services account. The Houston engagement on <a href="/results/">results</a> is described there without figures, because its data is confidential by contract.</p>
+<p>The order of work I follow in a home services account. The Houston engagement on <a href="/results/">results</a> is described there without figures, because its data is confidential by contract. For Houston businesses: <a href="/ppc-consultant-houston/">PPC consultant in Houston</a>.</p>
 <ol class="steps">
 <li><div><strong>Campaigns split by type of job</strong>, so urgent, cheaper work does not absorb the budget meant for installs and higher-value repairs.</div></li>
 <li><div><strong>Tracking that separates a booked job from a phone call</strong>, with the office marking call outcomes and the booked jobs fed back to Google.</div></li>
