@@ -2,7 +2,7 @@
 
 > Diego Willian Zietek, independent Google Ads and paid media consultant with 14+ years of hands-on work. Runs Google Ads, with Meta and Microsoft Advertising when they fit, personally, for a flat monthly fee. Accounts stay in the client's name. Based in Curitiba, Brazil; works remotely in English.
 
-Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-21.
+Full text of every page of https://googleadsfreelancer.com. Short index: https://googleadsfreelancer.com/llms.txt. Generated 2026-12-24.
 
 
 ---
@@ -1833,51 +1833,73 @@ US and Canadian clinics and practice groups, specialty practices, diagnostics an
 URL: https://googleadsfreelancer.com/saas-ppc/
 Description: SaaS PPC by an independent consultant: Google Ads connected to the CRM and reported in pipeline and CAC payback. Published B2B case with its limits.
 
-Software companies have the cleanest data in paid media and often the worst use of it. The CRM knows which trials became customers and what they pay; the ad platforms are optimizing toward sign-ups. Connecting the two is most of the job, and it is where a SaaS account starts here.
+Trials are cheap to count and say very little about revenue. I run SaaS accounts on two figures: qualified pipeline, and how many months it takes to earn back the cost of a customer. Your CRM and billing already hold both. The first job is getting them into Google Ads.
 
 ## Where SaaS accounts leak
 
-- Optimizing toward the top of the funnel. Free trials, demo requests and content downloads are easy to count and cheap to buy. Without product-qualified or sales-accepted stages flowing back, the platforms buy the cheapest sign-ups, which churn.
+Two campaigns spend the same money. The figures are invented, to show the arithmetic.
 
-- Competitor and category terms treated the same. "[Competitor] alternative" and "best [category] software" bring different buyers at different stages and should sit in separate campaigns with separate pages and expectations.
+| | Campaign A | Campaign B |
 
-- Brand taking the credit. Performance Max and broad match drift onto the brand name and the reported CAC looks wonderful. Brand is isolated, and the non-brand number is the one managed.
+| Spend | $6,000 | $6,000 |
 
-- Payback ignored. A customer acquired at $1,200 on a $49 monthly plan is a two-year payback before gross margin. The targets by plan and segment come from that arithmetic, not from a blended CAC.
+| Trials | 120 | 40 |
+
+| Cost per trial | $50 | $150 |
+
+| New customers at $99 a month | 6 | 8 |
+
+| CAC | $1,000 | $750 |
+
+| Payback before gross margin | About 10 months | Under 8 months |
+
+Google Ads sees the first three rows, so campaign A looks three times better and gets the budget. The last three rows sit in the CRM and in billing, and they favor campaign B. Most of the leaks I look for are versions of this one:
+
+- The trial is the goal. Smart Bidding buys more of whatever you mark as a conversion. Mark sign-ups and it will find people who sign up for things.
+
+- Two kinds of buyer share a page. Someone who types a rival's name plus "alternative" is ready to leave a contract. Someone who types "best payroll software" is still writing the list. Put them in one campaign and the page suits neither.
+
+- Your own name is in the numbers. When Performance Max picks up searches for your brand, its CAC falls and the report looks great. I take brand out and judge what is left.
+
+- The sale closes after the clock stops. Google Ads counts conversions for 30 days after the click by default. If your deals close in month three, the keyword never gets the credit unless somebody changed that setting.
 
 ## What management includes
 
-- Measurement to the CRM. GA4 and Tag Manager with a user ID, HubSpot or Salesforce stages (MQL, SQL, opportunity, closed won, with amount) imported to Google Ads and Microsoft Advertising as offline conversions, so the platforms optimize toward revenue. See conversion tracking.
+- The CRM connection comes first. HubSpot or Salesforce stages (MQL, SQL, opportunity, closed won) go back to Google Ads and Microsoft Advertising with the deal amount. Google began moving these uploads to its Data Manager API on June 15, 2026, so an older integration gets checked before anything else. More on conversion tracking.
 
-- Google Search by intent. Category, problem, integration and competitor campaigns, each with its own page and its own target, brand kept separate, Performance Max only with brand excluded and only once the conversion data deserves it.
+- Search campaigns split by what the person wants. A category search, a problem, an integration and a competitor's name each get a campaign, a page and a target. Performance Max waits for clean conversion data, then runs without your brand.
 
-- Microsoft Advertising for the professional audience on work devices, with LinkedIn profile bid adjustments Google cannot offer. Microsoft Ads →
+- Microsoft Advertising. You can raise or lower bids by the searcher's company, industry or job function, taken from LinkedIn profiles. Google has nothing like it. Microsoft Ads →
 
-- YouTube and Demand Gen for product demos and founder pieces, judged on the lift in branded search and on conversions, not on views. YouTube Ads →
+- Video, when there is something to show. A product demo or the founder on camera, through YouTube and Demand Gen. Views do not count as success. More people searching for your brand does, and so do conversions. YouTube Ads →
 
-- Pages per intent, built by me: comparison pages, integration pages, use-case pages, with the trial or demo form that asks the one qualifying question. See landing pages.
+- The landing pages. I build them myself: comparisons, integrations, use cases. Each has a trial or demo form with one qualifying question. See landing pages.
 
-- Reporting in pipeline and payback. Qualified pipeline, closed-won revenue and CAC payback by channel and segment, alongside the platform numbers.
+- A monthly report your CFO can read. Pipeline, closed-won revenue and payback for each channel and segment, next to what the ad platforms claim.
 
 ## A published SaaS result
 
-At Pontomais, a time-tracking and HR software company in Brazil, I rebuilt the Google Ads account as an employee. Contact requests from Google Ads went from about five in a month to the hundreds over eight months, approximate volumes from my own experience on the project, and the full note is on results. The market was Brazil and the currency was different, but the method was the one above: the account rebuilt around buying intent, landing page changes, and daily feedback from sales on the quality of each contact. Intuit QuickBooks and Skillshare are among the subscription brands I have worked on in agency and in-house roles.
+Pontomais sells time-tracking and HR software in Brazil. I was an employee there for two years from August 2017, and rebuilding the Google Ads account was one of my main jobs. When I arrived, it brought in roughly five contact requests in a month. I rebuilt it around searches from people ready to buy, recommended changes to the landing pages and spoke with sales every day about which contacts were any good. Eight months later the monthly volume was in the hundreds.
+
+Those volumes are approximate and come from my own experience on the project. No original report is published and the spend is not disclosed. The full note is on the results page. In agency and in-house roles I have also worked on Intuit QuickBooks and Skillshare.
 
 ## Who this fits
 
-B2B software companies in the US, Canada and anywhere that works in English, from seed to Series B or established vertical SaaS, spending roughly $5,000 to $80,000 a month on Google and Microsoft, with a CRM in use and a sales or product-led motion that can report stages. Consumer apps measured on installs are not a fit. For the wider B2B picture, see B2B PPC.
+You sell software to businesses, somebody keeps the CRM up to date, and roughly $5,000 to $80,000 a month goes to Google and Microsoft. That covers most companies between seed and Series B, along with older vertical SaaS. Sales-led and product-led both work if you can report stages. I work with companies in the US, Canada and elsewhere, in English.
+
+An app measured on installs needs a different specialist. If you sell to businesses and the product is something other than software, read B2B PPC.
 
 ### FAQ
 
-**What CAC should a SaaS company expect from Google Ads?** No honest number exists before the account and the CRM are read together. What is measurable from the first month is CAC by channel and segment against your plan prices, which gives payback, and that is the figure the targets are set from.
+**What is a good CAC for SaaS on Google Ads?** The one your price can pay back. At $49 a month, a customer who cost $1,200 takes about two years to earn back, before gross margin. At $400 a month the same customer takes three months. I set targets by plan from that sum, after reading the account and the CRM together.
 
-**Can you connect Google Ads to HubSpot or Salesforce?** Yes. Offline conversion import from CRM stages with amounts, enhanced conversions for leads, and a user ID in GA4 so the journey from click to closed won is visible. The setup is documented so your RevOps team owns it.
+**Does this work with HubSpot and Salesforce?** Yes, with both. Stages and deal amounts are imported as offline conversions. Enhanced conversions for leads add a second way to match a deal to its click, using the email address from the form. Your RevOps team gets the setup in writing.
 
-**Should we bid on competitor names?** Usually yes, in a separate campaign with its own page and a target that reflects the lower conversion rate. Comparison pages that are honest about where the competitor is better convert well and stay within the advertising rules.
+**Can we advertise on a competitor's name?** As a keyword, yes. Google does not restrict trademarks as keywords, although the name in the ad text can be restricted. I run it as a separate campaign and expect a lower conversion rate. The comparison page should admit where the rival is better.
 
-**Do you run product-led growth accounts?** Yes, provided product-qualified signals (activation, team invites, usage thresholds) can be fed back. Without them the platforms optimize toward sign-ups that never activate, and the budget is better spent elsewhere.
+**We are product-led, with no sales team. Can you help?** If the product can report activation, team invites or usage thresholds, yes. Those events stand in for sales stages. If the only thing you can send is a sign-up, fix that before raising the budget.
 
-**How much does SaaS PPC management cost?** A flat monthly fee set from the scope: platforms, markets, campaigns and how much landing page and tracking work is included. Never a percentage of spend. Quoted in US dollars, pounds or euros by email from the form. See pricing.
+**How much does SaaS PPC management cost?** A flat monthly fee. It depends on the platforms, the markets, the number of campaigns and how much tracking and page work there is. Fill in the form and the figure comes by email. The pricing page explains the model.
 
 
 ---
@@ -1983,59 +2005,59 @@ Engagements start with a fixed-price audit or, for a new account, a setup; eithe
 URL: https://googleadsfreelancer.com/google-ads-consultation/
 Description: Book a Google Ads consultation: one working session on your account with a senior independent consultant, written notes afterwards. Fixed price.
 
-Not every account needs an audit or a retainer. Sometimes a business needs a senior person to look at the account for an hour, answer the three questions that have been going around for months, and write down what to do next. That is the consultation, and it is the smallest way to work with me.
+One hour on your account with the person who would do the work. You bring the questions, I read the account before the call, and within two working days you have the answers in writing. It is the smallest way to work with me.
 
 ## When a consultation is the right size
 
-- A decision is pending. Whether to move to Performance Max, whether to take the agency's proposal, whether the budget increase is justified, whether to bid on the brand. A second opinion from someone with no retainer to win.
+An hour goes a long way when there is one question somebody has to answer this month. Four situations fit it well.
 
-- An in-house marketer wants a senior check. You run the account yourself and want an experienced pair of eyes on the structure, the tracking and the search terms before the next quarter.
+- The budget meeting is next week. Someone wants to go from $8,000 to $15,000 a month and nobody can say what the extra $7,000 would buy. Impression share lost to budget, the search terms and the share of conversions that came from your own brand name settle most of that in one sitting.
 
-- Something broke. Conversions stopped recording, the account was suspended, spend doubled overnight, and you need the cause and the fix without a six-week engagement.
+- The agency sent a proposal. More Performance Max, a higher fee, another twelve months. I read it next to the account and tell you which parts the data supports. My fee for the hour is the same whatever you decide.
 
-- You are choosing a vendor. You have two agency proposals and want them read by someone who runs accounts, with the questions to ask each one.
+- The numbers jumped. Conversions went to zero on a Tuesday, or spend doubled over a weekend. Google Ads keeps two years of change history, so we start with what was edited that day, by whom, and whether recommendations were being applied automatically.
+
+- You run it yourself. If you built the account alone, you get a second reader for the structure, the tags and the negative keywords, and a list to work through afterwards.
 
 ## How the consultation works
 
-- Before the call. You send the form with the spend band, the platforms and the questions. If the account is live, read-only access to Google Ads and GA4 so the hour is spent on answers rather than on screen-sharing.
+- You send the questions. The form asks for monthly spend and platforms. Add the two or three things you need answered. For a live account, invite me with read-only access in Google Ads and GA4: I can see campaigns and reports, and I cannot change anything.
 
-- The session. A video call of about an hour, in a US morning or early afternoon, working through the account and your questions in order of money at stake. Recorded if you want it.
+- We talk for about an hour. Video call, your account on screen, in a US morning or early afternoon. The question with the most money behind it goes first. If you want a recording, say so at the start.
 
-- Written notes within two working days. What was found, what to do, in what order, and what to measure to know it worked. Written so your team or your agency can act on it.
+- You get the notes. Within two working days: each question, the answer, the evidence from the account, what to do first and which number to watch afterwards. If your agency will make the changes, forward it to them.
 
-- Credited if it grows. If the consultation becomes a full audit or management within 60 days, the consultation fee is credited against it.
+- The fee can come back. Start an audit or management within 60 days and what you paid for the hour comes off the price.
 
 ## Consultation, audit or management
 
-| | Consultation | Audit | Management |
+| Where you are now | What fits | What you receive | Timing |
 
-| What it is | One working session plus notes | A full written review of every platform in scope | Running the account month to month |
+| You have one to three open questions | Consultation | An hour on the account and written answers | Notes in two working days |
 
-| Time | About an hour, notes within two working days | 5 to 7 working days | Ongoing, 30 days' notice either way |
+| Something is wrong and you cannot say what | Audit | Every platform in scope reviewed in writing, with fixes ranked | 5 to 7 working days |
 
-| Best for | A decision, a second opinion, a broken thing, an in-house check | Knowing everything that is wrong and what it costs | Having the senior person do the work |
+| You know what is wrong and have nobody to do it | Management | The account run by me every week | Month to month, 30 days' notice on either side |
 
-| Price | Fixed, quoted from the form | Fixed, set from spend, campaigns and platforms | Flat monthly fee, set from scope |
-
-| Credited against | An audit or management within 60 days | The first month of management | |
-
-How each is priced, with market ranges, is on pricing.
+An audit fee also comes off the first month of management. Market ranges for all three are on the pricing page.
 
 ## What a consultation is not
 
-It is not a sales call dressed as advice: the fee is the same whether or not you go on to work with me, and most consultations end with the notes. It is not a free audit; those are discussed on the audit page, with the reasons they are a poor idea. And it is not Google Ads training from the ground up; it assumes someone on your side runs or oversees the account already.
+There is no pitch at the end. If the notes are all you needed, we stop there.
+
+An hour is also too short for a full audit. I can tell you whether the tracking is sound. I cannot rank every problem in a five-year-old account, and the audit page explains what that takes and why free audits are a poor idea. Finally, this is advice for an account somebody already runs. If you have never opened Google Ads, take a course first and book the hour later.
 
 ### FAQ
 
-**How much does a Google Ads consultation cost?** A fixed fee quoted by email from the form within one working day, in US dollars, pounds or euros. It is credited against an audit or the first month of management if either follows within 60 days. See pricing for how everything is priced.
+**How much does a Google Ads consultation cost?** One fixed fee. Put your spend band and your questions in the form and the figure arrives by email within one working day, in US dollars unless you ask for another currency. The pricing page shows what senior consultants charge per hour in this market.
 
-**Can we book more than one session?** Yes. Some in-house teams book a session each month or each quarter as a standing review; that is agreed in writing after the first one, with the same notes each time.
+**Can this become a regular session?** Yes, monthly or quarterly, once the first one has shown it is useful. We put the arrangement in writing and every session ends with notes.
 
-**Do you need access to our account for a consultation?** It helps: read-only access to Google Ads and GA4 beforehand means the hour goes on answers. Without access, the session works from your screen share and your questions, and the notes say what to check.
+**What if I cannot give you access first?** Then you share your screen and we work from there. Expect fewer answers in the hour, because part of it goes on finding things. The notes will list what to check yourself.
 
-**Which platforms can the consultation cover?** Google Ads (Search, Shopping, Performance Max, YouTube, Demand Gen), Microsoft Advertising and Meta Ads, plus GA4, Tag Manager and landing pages.
+**Is it only for Google Ads?** No. Bring questions about Microsoft Advertising, Meta Ads, GA4, Tag Manager or the landing pages behind the ads. On the Google side that includes Search, Shopping, Performance Max, YouTube and Demand Gen.
 
-**What time zones work for the call?** I work from Curitiba, Brazil, on GMT-3 all year, one to five hours ahead of US time zones depending on the zone and the season, so a US morning or early afternoon works for both of us. UK and Irish businesses have the same session on ppcconsultancy.uk, quoted in pounds.
+**What time zones work for the call?** I am in Curitiba, Brazil, on GMT-3 all year. In January, 9 a.m. in New York is 11 a.m. here and 9 a.m. in Los Angeles is 2 p.m. here, so US mornings and early afternoons work. For the UK and Ireland the session is on ppcconsultancy.uk, quoted in pounds.
 
 
 ---

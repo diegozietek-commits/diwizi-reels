@@ -471,47 +471,60 @@ PAGES = [
 "meta": "SaaS PPC by an independent consultant: Google Ads connected to the CRM and reported in pipeline and CAC payback. Published B2B case with its limits.",
 "kicker": "SaaS PPC",
 "h1": "SaaS PPC measured in qualified pipeline and CAC payback, by one consultant on Google and Microsoft",
-"lead": "Software companies have the cleanest data in paid media and often the worst use of it. The CRM knows which trials became customers and what they pay; the ad platforms are optimizing toward sign-ups. Connecting the two is most of the job, and it is where a SaaS account starts here.",
+"lead": "Trials are cheap to count and say very little about revenue. I run SaaS accounts on two figures: qualified pipeline, and how many months it takes to earn back the cost of a customer. Your CRM and billing already hold both. The first job is getting them into Google Ads.",
 "service_name": "SaaS PPC management",
 "body": """
 <section><div class="wrap">
 <h2>Where SaaS accounts leak</h2>
+<p>Two campaigns spend the same money. The figures are invented, to show the arithmetic.</p>
+<table>
+<tr><th></th><th>Campaign A</th><th>Campaign B</th></tr>
+<tr><td>Spend</td><td>$6,000</td><td>$6,000</td></tr>
+<tr><td>Trials</td><td>120</td><td>40</td></tr>
+<tr><td>Cost per trial</td><td>$50</td><td>$150</td></tr>
+<tr><td>New customers at $99 a month</td><td>6</td><td>8</td></tr>
+<tr><td>CAC</td><td>$1,000</td><td>$750</td></tr>
+<tr><td>Payback before gross margin</td><td>About 10 months</td><td>Under 8 months</td></tr>
+</table>
+<p>Google Ads sees the first three rows, so campaign A looks three times better and gets the budget. The last three rows sit in the CRM and in billing, and they favor campaign B. Most of the leaks I look for are versions of this one:</p>
 <ul>
-<li><strong>Optimizing toward the top of the funnel.</strong> Free trials, demo requests and content downloads are easy to count and cheap to buy. Without product-qualified or sales-accepted stages flowing back, the platforms buy the cheapest sign-ups, which churn.</li>
-<li><strong>Competitor and category terms treated the same.</strong> "[Competitor] alternative" and "best [category] software" bring different buyers at different stages and should sit in separate campaigns with separate pages and expectations.</li>
-<li><strong>Brand taking the credit.</strong> Performance Max and broad match drift onto the brand name and the reported CAC looks wonderful. Brand is isolated, and the non-brand number is the one managed.</li>
-<li><strong>Payback ignored.</strong> A customer acquired at $1,200 on a $49 monthly plan is a two-year payback before gross margin. The targets by plan and segment come from that arithmetic, not from a blended CAC.</li>
+<li><strong>The trial is the goal.</strong> Smart Bidding buys more of whatever you mark as a conversion. Mark sign-ups and it will find people who sign up for things.</li>
+<li><strong>Two kinds of buyer share a page.</strong> Someone who types a rival's name plus "alternative" is ready to leave a contract. Someone who types "best payroll software" is still writing the list. Put them in one campaign and the page suits neither.</li>
+<li><strong>Your own name is in the numbers.</strong> When Performance Max picks up searches for your brand, its CAC falls and the report looks great. I take brand out and judge what is left.</li>
+<li><strong>The sale closes after the clock stops.</strong> Google Ads counts conversions for <a href="https://support.google.com/google-ads/answer/3123169" rel="noopener">30 days after the click by default</a>. If your deals close in month three, the keyword never gets the credit unless somebody changed that setting.</li>
 </ul>
 </div></section>
 
 <section><div class="wrap">
 <h2>What management includes</h2>
 <ol class="steps">
-<li><div><strong>Measurement to the CRM.</strong> GA4 and Tag Manager with a user ID, HubSpot or Salesforce stages (MQL, SQL, opportunity, closed won, with amount) imported to Google Ads and Microsoft Advertising as offline conversions, so the platforms optimize toward revenue. See <a href="/conversion-tracking-setup/">conversion tracking</a>.</div></li>
-<li><div><strong>Google Search by intent.</strong> Category, problem, integration and competitor campaigns, each with its own page and its own target, brand kept separate, Performance Max only with brand excluded and only once the conversion data deserves it.</div></li>
-<li><div><strong>Microsoft Advertising</strong> for the professional audience on work devices, with LinkedIn profile bid adjustments Google cannot offer. <a href="/microsoft-ads-management/">Microsoft Ads →</a></div></li>
-<li><div><strong>YouTube and Demand Gen</strong> for product demos and founder pieces, judged on the lift in branded search and on conversions, not on views. <a href="/youtube-ads-management/">YouTube Ads →</a></div></li>
-<li><div><strong>Pages per intent</strong>, built by me: comparison pages, integration pages, use-case pages, with the trial or demo form that asks the one qualifying question. See <a href="/landing-pages/">landing pages</a>.</div></li>
-<li><div><strong>Reporting in pipeline and payback.</strong> Qualified pipeline, closed-won revenue and CAC payback by channel and segment, alongside the platform numbers.</div></li>
+<li><div><strong>The CRM connection comes first.</strong> HubSpot or Salesforce stages (MQL, SQL, opportunity, closed won) go back to Google Ads and Microsoft Advertising with the deal amount. Google began moving these uploads to its <a href="https://support.google.com/google-ads/answer/15713840" rel="noopener">Data Manager API</a> on June 15, 2026, so an older integration gets checked before anything else. More on <a href="/conversion-tracking-setup/">conversion tracking</a>.</div></li>
+<li><div><strong>Search campaigns split by what the person wants.</strong> A category search, a problem, an integration and a competitor's name each get a campaign, a page and a target. Performance Max waits for clean conversion data, then runs without your brand.</div></li>
+<li><div><strong>Microsoft Advertising.</strong> You can raise or lower bids by the searcher's company, industry or job function, taken from LinkedIn profiles. Google has nothing like it. <a href="/microsoft-ads-management/">Microsoft Ads →</a></div></li>
+<li><div><strong>Video, when there is something to show.</strong> A product demo or the founder on camera, through YouTube and Demand Gen. Views do not count as success. More people searching for your brand does, and so do conversions. <a href="/youtube-ads-management/">YouTube Ads →</a></div></li>
+<li><div><strong>The landing pages.</strong> I build them myself: comparisons, integrations, use cases. Each has a trial or demo form with one qualifying question. See <a href="/landing-pages/">landing pages</a>.</div></li>
+<li><div><strong>A monthly report your CFO can read.</strong> Pipeline, closed-won revenue and payback for each channel and segment, next to what the ad platforms claim.</div></li>
 </ol>
 </div></section>
 
 <section><div class="wrap">
 <h2>A published SaaS result</h2>
-<p>At Pontomais, a time-tracking and HR software company in Brazil, I rebuilt the Google Ads account as an employee. Contact requests from Google Ads went from about five in a month to the hundreds over eight months, approximate volumes from my own experience on the project, and the full note is on <a href="/results/">results</a>. The market was Brazil and the currency was different, but the method was the one above: the account rebuilt around buying intent, landing page changes, and daily feedback from sales on the quality of each contact. Intuit QuickBooks and Skillshare are among the subscription brands I have worked on in agency and in-house roles.</p>
+<p>Pontomais sells time-tracking and HR software in Brazil. I was an employee there for two years from August 2017, and rebuilding the Google Ads account was one of my main jobs. When I arrived, it brought in roughly five contact requests in a month. I rebuilt it around searches from people ready to buy, recommended changes to the landing pages and spoke with sales every day about which contacts were any good. Eight months later the monthly volume was in the hundreds.</p>
+<p>Those volumes are approximate and come from my own experience on the project. No original report is published and the spend is not disclosed. The full note is on the <a href="/results/">results page</a>. In agency and in-house roles I have also worked on Intuit QuickBooks and Skillshare.</p>
 </div></section>
 
 <section><div class="wrap">
 <h2>Who this fits</h2>
-<p>B2B software companies in the US, Canada and anywhere that works in English, from seed to Series B or established vertical SaaS, spending roughly $5,000 to $80,000 a month on Google and Microsoft, with a CRM in use and a sales or product-led motion that can report stages. Consumer apps measured on installs are not a fit. For the wider B2B picture, see <a href="/b2b-ppc/">B2B PPC</a>.</p>
+<p>You sell software to businesses, somebody keeps the CRM up to date, and roughly $5,000 to $80,000 a month goes to Google and Microsoft. That covers most companies between seed and Series B, along with older vertical SaaS. Sales-led and product-led both work if you can report stages. I work with companies in the US, Canada and elsewhere, in English.</p>
+<p>An app measured on installs needs a different specialist. If you sell to businesses and the product is something other than software, read <a href="/b2b-ppc/">B2B PPC</a>.</p>
 </div></section>
 """,
 "faq": [
-("What CAC should a SaaS company expect from Google Ads?", "No honest number exists before the account and the CRM are read together. What is measurable from the first month is CAC by channel and segment against your plan prices, which gives payback, and that is the figure the targets are set from."),
-("Can you connect Google Ads to HubSpot or Salesforce?", "Yes. Offline conversion import from CRM stages with amounts, enhanced conversions for leads, and a user ID in GA4 so the journey from click to closed won is visible. The setup is documented so your RevOps team owns it."),
-("Should we bid on competitor names?", "Usually yes, in a separate campaign with its own page and a target that reflects the lower conversion rate. Comparison pages that are honest about where the competitor is better convert well and stay within the advertising rules."),
-("Do you run product-led growth accounts?", "Yes, provided product-qualified signals (activation, team invites, usage thresholds) can be fed back. Without them the platforms optimize toward sign-ups that never activate, and the budget is better spent elsewhere."),
-("How much does SaaS PPC management cost?", "A flat monthly fee set from the scope: platforms, markets, campaigns and how much landing page and tracking work is included. Never a percentage of spend. Quoted in US dollars, pounds or euros by email from the form. See <a href=\"/pricing/\">pricing</a>."),
+("What is a good CAC for SaaS on Google Ads?", "The one your price can pay back. At $49 a month, a customer who cost $1,200 takes about two years to earn back, before gross margin. At $400 a month the same customer takes three months. I set targets by plan from that sum, after reading the account and the CRM together."),
+("Does this work with HubSpot and Salesforce?", "Yes, with both. Stages and deal amounts are imported as offline conversions. Enhanced conversions for leads add a second way to match a deal to its click, using the email address from the form. Your RevOps team gets the setup in writing."),
+("Can we advertise on a competitor's name?", "As a keyword, yes. Google <a href=\"https://support.google.com/adspolicy/answer/6118\" rel=\"noopener\">does not restrict trademarks as keywords</a>, although the name in the ad text can be restricted. I run it as a separate campaign and expect a lower conversion rate. The comparison page should admit where the rival is better."),
+("We are product-led, with no sales team. Can you help?", "If the product can report activation, team invites or usage thresholds, yes. Those events stand in for sales stages. If the only thing you can send is a sign-up, fix that before raising the budget."),
+("How much does SaaS PPC management cost?", "A flat monthly fee. It depends on the platforms, the markets, the number of campaigns and how much tracking and page work there is. Fill in the form and the figure comes by email. The <a href=\"/pricing/\">pricing page</a> explains the model."),
 ],
 "related": ["b2b-ppc", "microsoft-ads-management", "conversion-tracking-setup", "landing-pages"],
 },
@@ -601,53 +614,53 @@ PAGES = [
 "meta": "Book a Google Ads consultation: one working session on your account with a senior independent consultant, written notes afterwards. Fixed price.",
 "kicker": "Google Ads consultation",
 "h1": "A Google Ads consultation: one working session on your account, with written notes, before or instead of a retainer",
-"lead": "Not every account needs an audit or a retainer. Sometimes a business needs a senior person to look at the account for an hour, answer the three questions that have been going around for months, and write down what to do next. That is the consultation, and it is the smallest way to work with me.",
+"lead": "One hour on your account with the person who would do the work. You bring the questions, I read the account before the call, and within two working days you have the answers in writing. It is the smallest way to work with me.",
 "service_name": "Google Ads consultation",
 "body": """
 <section><div class="wrap">
 <h2>When a consultation is the right size</h2>
+<p>An hour goes a long way when there is one question somebody has to answer this month. Four situations fit it well.</p>
 <ul>
-<li><strong>A decision is pending.</strong> Whether to move to Performance Max, whether to take the agency's proposal, whether the budget increase is justified, whether to bid on the brand. A second opinion from someone with no retainer to win.</li>
-<li><strong>An in-house marketer wants a senior check.</strong> You run the account yourself and want an experienced pair of eyes on the structure, the tracking and the search terms before the next quarter.</li>
-<li><strong>Something broke.</strong> Conversions stopped recording, the account was suspended, spend doubled overnight, and you need the cause and the fix without a six-week engagement.</li>
-<li><strong>You are choosing a vendor.</strong> You have two agency proposals and want them read by someone who runs accounts, with the questions to ask each one.</li>
+<li><strong>The budget meeting is next week.</strong> Someone wants to go from $8,000 to $15,000 a month and nobody can say what the extra $7,000 would buy. Impression share lost to budget, the search terms and the share of conversions that came from your own brand name settle most of that in one sitting.</li>
+<li><strong>The agency sent a proposal.</strong> More Performance Max, a higher fee, another twelve months. I read it next to the account and tell you which parts the data supports. My fee for the hour is the same whatever you decide.</li>
+<li><strong>The numbers jumped.</strong> Conversions went to zero on a Tuesday, or spend doubled over a weekend. Google Ads keeps <a href="https://support.google.com/google-ads/answer/19888" rel="noopener">two years of change history</a>, so we start with what was edited that day, by whom, and whether recommendations were being applied automatically.</li>
+<li><strong>You run it yourself.</strong> If you built the account alone, you get a second reader for the structure, the tags and the negative keywords, and a list to work through afterwards.</li>
 </ul>
 </div></section>
 
 <section><div class="wrap">
 <h2>How the consultation works</h2>
 <ol class="steps">
-<li><div><strong>Before the call.</strong> You send the form with the spend band, the platforms and the questions. If the account is live, read-only access to Google Ads and GA4 so the hour is spent on answers rather than on screen-sharing.</div></li>
-<li><div><strong>The session.</strong> A video call of about an hour, in a US morning or early afternoon, working through the account and your questions in order of money at stake. Recorded if you want it.</div></li>
-<li><div><strong>Written notes within two working days.</strong> What was found, what to do, in what order, and what to measure to know it worked. Written so your team or your agency can act on it.</div></li>
-<li><div><strong>Credited if it grows.</strong> If the consultation becomes a <a href="/google-ads-audit/">full audit</a> or <a href="/google-ads-management/">management</a> within 60 days, the consultation fee is credited against it.</div></li>
+<li><div><strong>You send the questions.</strong> The form asks for monthly spend and platforms. Add the two or three things you need answered. For a live account, invite me with read-only access in Google Ads and GA4: I can see campaigns and reports, and I cannot change anything.</div></li>
+<li><div><strong>We talk for about an hour.</strong> Video call, your account on screen, in a US morning or early afternoon. The question with the most money behind it goes first. If you want a recording, say so at the start.</div></li>
+<li><div><strong>You get the notes.</strong> Within two working days: each question, the answer, the evidence from the account, what to do first and which number to watch afterwards. If your agency will make the changes, forward it to them.</div></li>
+<li><div><strong>The fee can come back.</strong> Start an <a href="/google-ads-audit/">audit</a> or <a href="/google-ads-management/">management</a> within 60 days and what you paid for the hour comes off the price.</div></li>
 </ol>
 </div></section>
 
 <section><div class="wrap">
 <h2>Consultation, audit or management</h2>
 <table>
-<tr><th></th><th>Consultation</th><th>Audit</th><th>Management</th></tr>
-<tr><td>What it is</td><td>One working session plus notes</td><td>A full written review of every platform in scope</td><td>Running the account month to month</td></tr>
-<tr><td>Time</td><td>About an hour, notes within two working days</td><td>5 to 7 working days</td><td>Ongoing, 30 days' notice either way</td></tr>
-<tr><td>Best for</td><td>A decision, a second opinion, a broken thing, an in-house check</td><td>Knowing everything that is wrong and what it costs</td><td>Having the senior person do the work</td></tr>
-<tr><td>Price</td><td>Fixed, quoted from the form</td><td>Fixed, set from spend, campaigns and platforms</td><td>Flat monthly fee, set from scope</td></tr>
-<tr><td>Credited against</td><td>An audit or management within 60 days</td><td>The first month of management</td><td></td></tr>
+<tr><th>Where you are now</th><th>What fits</th><th>What you receive</th><th>Timing</th></tr>
+<tr><td>You have one to three open questions</td><td>Consultation</td><td>An hour on the account and written answers</td><td>Notes in two working days</td></tr>
+<tr><td>Something is wrong and you cannot say what</td><td><a href="/google-ads-audit/">Audit</a></td><td>Every platform in scope reviewed in writing, with fixes ranked</td><td>5 to 7 working days</td></tr>
+<tr><td>You know what is wrong and have nobody to do it</td><td><a href="/google-ads-management/">Management</a></td><td>The account run by me every week</td><td>Month to month, 30 days' notice on either side</td></tr>
 </table>
-<p>How each is priced, with market ranges, is on <a href="/pricing/">pricing</a>.</p>
+<p>An audit fee also comes off the first month of management. Market ranges for all three are on the <a href="/pricing/">pricing page</a>.</p>
 </div></section>
 
 <section><div class="wrap">
 <h2>What a consultation is not</h2>
-<p>It is not a sales call dressed as advice: the fee is the same whether or not you go on to work with me, and most consultations end with the notes. It is not a free audit; those are discussed on the <a href="/google-ads-audit/">audit page</a>, with the reasons they are a poor idea. And it is not Google Ads training from the ground up; it assumes someone on your side runs or oversees the account already.</p>
+<p>There is no pitch at the end. If the notes are all you needed, we stop there.</p>
+<p>An hour is also too short for a full audit. I can tell you whether the tracking is sound. I cannot rank every problem in a five-year-old account, and the <a href="/google-ads-audit/">audit page</a> explains what that takes and why free audits are a poor idea. Finally, this is advice for an account somebody already runs. If you have never opened Google Ads, take a course first and book the hour later.</p>
 </div></section>
 """,
 "faq": [
-("How much does a Google Ads consultation cost?", "A fixed fee quoted by email from the form within one working day, in US dollars, pounds or euros. It is credited against an audit or the first month of management if either follows within 60 days. See <a href=\"/pricing/\">pricing</a> for how everything is priced."),
-("Can we book more than one session?", "Yes. Some in-house teams book a session each month or each quarter as a standing review; that is agreed in writing after the first one, with the same notes each time."),
-("Do you need access to our account for a consultation?", "It helps: read-only access to Google Ads and GA4 beforehand means the hour goes on answers. Without access, the session works from your screen share and your questions, and the notes say what to check."),
-("Which platforms can the consultation cover?", "Google Ads (Search, Shopping, Performance Max, YouTube, Demand Gen), Microsoft Advertising and Meta Ads, plus GA4, Tag Manager and landing pages."),
-("What time zones work for the call?", "I work from Curitiba, Brazil, on GMT-3 all year, one to five hours ahead of US time zones depending on the zone and the season, so a US morning or early afternoon works for both of us. UK and Irish businesses have the same session on <a href=\"https://ppcconsultancy.uk/ppc-consultation/\" rel=\"noopener\">ppcconsultancy.uk</a>, quoted in pounds."),
+("How much does a Google Ads consultation cost?", "One fixed fee. Put your spend band and your questions in the form and the figure arrives by email within one working day, in US dollars unless you ask for another currency. The <a href=\"/pricing/\">pricing page</a> shows what senior consultants charge per hour in this market."),
+("Can this become a regular session?", "Yes, monthly or quarterly, once the first one has shown it is useful. We put the arrangement in writing and every session ends with notes."),
+("What if I cannot give you access first?", "Then you share your screen and we work from there. Expect fewer answers in the hour, because part of it goes on finding things. The notes will list what to check yourself."),
+("Is it only for Google Ads?", "No. Bring questions about Microsoft Advertising, Meta Ads, GA4, Tag Manager or the landing pages behind the ads. On the Google side that includes Search, Shopping, Performance Max, YouTube and Demand Gen."),
+("What time zones work for the call?", "I am in Curitiba, Brazil, on GMT-3 all year. In January, 9 a.m. in New York is 11 a.m. here and 9 a.m. in Los Angeles is 2 p.m. here, so US mornings and early afternoons work. For the UK and Ireland the session is on <a href=\"https://ppcconsultancy.uk/ppc-consultation/\" rel=\"noopener\">ppcconsultancy.uk</a>, quoted in pounds."),
 ],
 "related": ["google-ads-consultant", "freelance-ppc-consultant", "google-ads-audit", "google-ads-management"],
 },
